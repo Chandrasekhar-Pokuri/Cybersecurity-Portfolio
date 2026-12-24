@@ -51,9 +51,9 @@ Currently strengthening my practical capabilities in SOC operations, threat moni
 
 ## Important Note
 
-This portfolio contains training exercises, authorized lab work, research, and documented investigation case studies. It does not represent all activities as production SOC experience.
+This portfolio contains cybersecurity training exercises, authorized lab work, practical VAPT activities, research, and documented investigation case studies. These activities are presented transparently and are not claimed as production SOC experience.
 
 ## Contact
 
-- GitHub: 
+- GitHub: https://github.com/Chandrasekhar-Pokuri
 - LinkedIn:
