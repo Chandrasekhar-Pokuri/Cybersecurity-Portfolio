@@ -176,6 +176,21 @@ This practical investigation demonstrated how Splunk can be used to analyze fire
 
 The investigation identified repeated allowed SMB traffic between the observed source and destination IP addresses. Further endpoint and authentication evidence is necessary before classifying the activity as malicious.
 
+## Investigation Evidence
+
+The following screenshots provide visual evidence of the Splunk firewall traffic investigation.
+
+### 1. Destination IP Analysis
+![Destination IP Analysis](screenshots/dst_ip.png)
+### 2. Destination Port Analysis
+![Destination Port Analysis](screenshots/dst_port.png)
+### 3. Source IP Analysis
+![Source IP Analysis](screenshots/src_ip.png)
+### 4. Firewall ALLOW Analysis
+![Firewall ALLOW Analysis](screenshots/Firewall_allow.png)
+### 5. Traffic Timeline Analysis
+![Traffic Timeline Analysis](screenshots/timechart.png)
+
 ## 9. Tools and Technologies
 
 - Splunk Enterprise
