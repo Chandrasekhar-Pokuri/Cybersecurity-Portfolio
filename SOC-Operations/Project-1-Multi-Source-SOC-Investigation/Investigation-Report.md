@@ -88,6 +88,21 @@ These records indicate potentially suspicious account and privilege-management a
 
 A search for failed logons associated with `hacker` returned no matching records in the inspected dataset.
 
+### Supporting Evidence
+
+- [Windows Event Distribution](screenshots/windows/windows_event_distribution.png)
+- [Successful Logons](screenshots/windows/windows_event_4624_successful_logons.png)
+- [Failed Logons](screenshots/windows/windows_event_4625_failed_logons.png)
+- [Process Creation Events](screenshots/windows/windows_event_4688_process_creation.png)
+- [Suspicious Mimikatz Process](screenshots/windows/windows_suspicious_process_mimikatz.png)
+- [Suspicious Procdump Process](screenshots/windows/windows_suspicious_process_procdump.png)
+- [Account Creation](screenshots/windows/windows_account_creation_hacker.png)
+- [Administrator Group Modification](screenshots/windows/windows_admin_group_modification.png)
+- [Scheduled Task Activity](screenshots/windows/windows_scheduled_task_updater.png)
+- [PowerShell Activity](screenshots/windows/windows_powershell_payload_retrieval.png)
+- [Certutil Activity](screenshots/windows/windows_certutil_download.png)
+- [PsExec Activity](screenshots/windows/windows_psexec_activity.png)
+
 ## 5. Firewall Investigation
 
 ### 5.1 Source IP Analysis
@@ -122,6 +137,17 @@ Both results are retained as separate observations. No unsupported explanation i
 The repeated allowed TCP traffic to destination port 445 warrants investigation because SMB traffic can be relevant to internal resource access and lateral movement investigations.
 
 However, an ALLOW firewall action does not independently prove that an SMB session was established, files were accessed, or data was transferred successfully.
+
+### Supporting Evidence
+
+- [Top Source IPs](screenshots/firewall/firewall_top_source_ips.png)
+- [Source IP Investigation](screenshots/firewall/firewall_source_ip_203_0_113_50.png)
+- [Destination IP Analysis](screenshots/firewall/firewall_destination_ip_10_10_50_1.png)
+- [Destination Port 445](screenshots/firewall/firewall_destination_port_445.png)
+- [Allowed Traffic](screenshots/firewall/firewall_allowed_traffic.png)
+- [Historical 785 Event Result](screenshots/firewall/firewall_785_event_result.png)
+- [Revalidated 942 Event Result](screenshots/firewall/firewall_942_event_result.png)
+- [Firewall Traffic Timeline](screenshots/firewall/firewall_traffic_timeline.png)
 
 ## 6. DNS Investigation
 
@@ -173,6 +199,16 @@ This regular pattern may indicate automated domain-generation or repeated lookup
 
 Further endpoint and network evidence would be required to establish the cause.
 
+### Supporting Evidence
+
+- [Top DNS Domains](screenshots/dns/dns_top_domains.png)
+- [Least Frequent Domains](screenshots/dns/dns_least_frequent_domains.png)
+- [Suspicious Domains](screenshots/dns/dns_suspicious_domains.png)
+- [DNS Responses to 203.0.113.50](screenshots/dns/dns_response_203_0_113_50.png)
+- [Beacon Domain Resolution](screenshots/dns/dns_beacon_domain_resolution.png)
+- [NXDOMAIN Analysis](screenshots/dns/dns_nxdomain_analysis.png)
+- [NXDOMAIN Time Distribution](screenshots/dns/dns_nxdomain_time_distribution.png)
+
 ## 7. VPN Investigation
 
 ### 7.1 VPN Event Distribution
@@ -218,6 +254,16 @@ The absence of matching records is a visibility limitation and does not prove th
 
 The recorded data volume alone does not establish data exfiltration.
 
+### Supporting Evidence
+
+- [VPN Event Distribution](screenshots/vpn/vpn_event_distribution.png)
+- [VPN Authentication Failures](screenshots/vpn/vpn_authentication_failures.png)
+- [Successful VPN Connection](screenshots/vpn/vpn_successful_connection.png)
+- [Assigned VPN IP](screenshots/vpn/vpn_assigned_ip.png)
+- [VPN Session Duration](screenshots/vpn/vpn_session_duration.png)
+- [VPN Data Transfer](screenshots/vpn/vpn_bytes_transferred.png)
+- [VPN User and Source IP Correlation](screenshots/vpn/vpn_user_source_ip_correlation.png)
+
 ## 8. Cross-Source Correlation
 
 The investigation used the common test IP `203.0.113.50` to compare evidence across four datasets.
@@ -246,6 +292,13 @@ The investigation used SPL commands including:
 - `latest`
 
 These commands helped normalize timestamps, align common indicators and compare activity across the available datasets.
+
+### Supporting Evidence
+
+- [Multi-Source Correlation Query](screenshots/correlation/correlation_multisource_query.png)
+- [Correlation Event Counts](screenshots/correlation/correlation_event_counts.png)
+- [Source IP Activity Timeline](screenshots/correlation/correlation_source_ip_timeline.png)
+- [Consolidated Incident Timeline](screenshots/correlation/correlation_consolidated_timeline.png)
 
 ## 9. Consolidated Investigation Timeline
 
