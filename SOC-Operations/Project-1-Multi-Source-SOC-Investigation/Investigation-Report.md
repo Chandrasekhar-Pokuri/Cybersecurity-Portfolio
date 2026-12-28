@@ -145,7 +145,6 @@ However, an ALLOW firewall action does not independently prove that an SMB sessi
 - [Destination IP Analysis](screenshots/firewall/firewall_destination_ip_10_10_50_1.png)
 - [Destination Port 445](screenshots/firewall/firewall_destination_port_445.png)
 - [Allowed Traffic](screenshots/firewall/firewall_allowed_traffic.png)
-- [Historical 785 Event Result](screenshots/firewall/firewall_785_event_result.png)
 - [Revalidated 942 Event Result](screenshots/firewall/firewall_942_event_result.png)
 - [Firewall Traffic Timeline](screenshots/firewall/firewall_traffic_timeline.png)
 
